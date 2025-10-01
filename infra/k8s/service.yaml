@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: vigilant-aarav-6b3e92b7f2-srv
+spec:
+  selector:
+    app: vigilant-aarav-6b3e92b7f2
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
